@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Radar - Product Reviews</title>
+    <meta name="description" content="Explore product reviews, shopping guides and deals on Shop Radar.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Shop Radar</h1>
+        <input type="search" id="search" placeholder="Search products...">
+    </header>
+
+    <nav>
+        <button onclick="filterProducts('all')">Home</button>
+        <button onclick="filterProducts('electronics')">Electronics</button>
+        <button onclick="filterProducts('fashion')">Fashion</button>
+        <button onclick="filterProducts('home')">Home & Kitchen</button>
+    </nav>
+
+    <div class="ad-banner">
+        Advertisement
+    </div>
+
+<section class="hero-slider">
+    <div class="slide active">
+        <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1600" alt="Electronics">
+        <h2>Explore Electronics</h2>
+    </div>
+    <div class="slide">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600" alt="Fashion">
+        <h2>Discover Fashion</h2>
+    </div>
+    <div class="slide">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1600" alt="Home">
+        <h2>Home & Kitchen</h2>
+    </div>
+</section>
+
+    <main>
+        <h2>Explore Products</h2>
+        <div id="products" class="product-grid"></div>
+    </main>
+
+    <div class="ad-banner">
+        Advertisement
+    </div>
+
+    <footer>
+        <p>© 2026 Shop Radar</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
